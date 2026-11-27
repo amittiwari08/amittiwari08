@@ -1,5 +1,102 @@
-# 💫 About Me:
-# About Me<br><br>I'm Amit Kumar, a Computer Science and Engineering student at Birla Institute of Technology, graduating in 2027. I'm a passionate Software Developer with hands-on experience building production web applications, mobile applications, backend systems, and AI-powered solutions.<br><br>I currently work as a Software Developer Intern at Agrix Agrotech Pvt. Ltd., where I develop Flutter applications, build features from scratch, integrate REST APIs, and implement machine-operation and map-based tracking workflows.<br><br>Alongside my internship, I've worked as a Freelance Full-Stack Developer, building BookingCRM, a production CRM platform using React, TypeScript, NestJS, PostgreSQL, Prisma, and Redis. I've also delivered multiple client websites for Indian and international clients.<br><br>I'm interested in building scalable software products, solving real-world engineering problems, exploring Generative AI, and turning ideas into working applications.<br><br>## 💼 Experience<br><br>**Software Developer Intern – Agrix Agrotech Pvt. Ltd.**<br>- Developing multiple Flutter applications and features from scratch.<br>- REST API integration and backend-connected workflows.<br>- Machine-operation features, searchable dropdowns, and map-based tracking.<br>- Debugging authentication, API, and application issues.<br><br>**Freelance Full-Stack Developer – BookingCRM**<br>- Built and maintained a production CRM platform.<br>- Developed backend APIs, database workflows, authentication, RBAC, and Redis caching.<br>- Worked with React, TypeScript, NestJS, PostgreSQL, Prisma, and Docker.<br><br>**Freelance Web Developer – Client Projects**<br>- Built and deployed business and travel websites.<br>- Worked with Indian and international clients.<br>- Developed responsive websites using React, Next.js, TypeScript, and Tailwind CSS.<br><br>## 🛠️ Technical Skills<br><br>**Programming:** Python, C++, Java, JavaScript, TypeScript, SQL, Dart<br><br>**Frontend:** React.js, Next.js, HTML5, CSS3, Tailwind CSS, Responsive UI<br><br>**Backend:** Node.js, NestJS, Express.js, REST APIs, JWT, RBAC<br><br>**Databases:** PostgreSQL, MySQL, MongoDB, Redis, Prisma<br><br>**Mobile Development:** Flutter, Dart, REST API Integration<br><br>**AI & Generative AI:** RAG, LLM Applications, LangChain, FAISS, Sentence Transformers, Embeddings, Semantic Search, Llama.cpp, Local LLM Inference, Streamlit, Prompt Engineering<br><br>**Tools & Platforms:** Git, GitHub, Docker, Postman, CI/CD, Vercel, Render, Neon<br><br>**Computer Science:** DSA, OOP, DBMS, Operating Systems, Computer Networks<br><br>## 🚀 Featured Projects<br><br>**1. BookingCRM – Production CRM Platform**<br>A full-stack CRM platform featuring booking management, customer management, revenue dashboards, notifications, global search, activity logs, authentication, and role-based access control.<br><br>Tech: React, TypeScript, NestJS, PostgreSQL, Prisma, Redis.<br><br>**2. RAG-Powered Document Q&A System**<br>An offline AI application that allows users to upload documents and ask questions. Uses semantic search and a local LLM to generate context-grounded answers with source citations.<br><br>Tech: Python, Streamlit, LangChain, FAISS, Sentence Transformers, Llama.cpp.<br><br>**3. OmniMind AI – AI Task Workspace**<br>An AI task-workspace MVP designed to interpret tasks, break them into smaller steps, select suitable AI capabilities, and verify results. Currently under development.<br><br>Tech: Next.js, React, TypeScript, Tailwind CSS.<br><br>**4. Freelance Client Websites**<br>Developed responsive websites for DZ Marketing Solutions, Dasyazuber Travel, and i-Spot Solutions.<br><br>## 🤝 Currently Working On<br>Flutter application development, full-stack engineering, and expanding my AI-powered application development skills.<br><br>## 🤝 Looking to Collaborate On<br>Full-stack applications, SaaS platforms, AI/LLM products, automation tools, and innovative mobile applications.<br><br>## 🌱 Currently Learning<br>Advanced system design, scalable backend architecture, Generative AI, LLM integrations, and production-level software engineering.<br><br>## 💬 Ask Me About<br>React, Next.js, Node.js, NestJS, Flutter, REST APIs, PostgreSQL, Redis, CRM development, RAG, and AI applications.<br><br>## ⚡ Fun Fact<br>I enjoy turning ideas into real working products and have experience building software for both freelance clients and production environments.
+# About Me
+
+I'm Amit Kumar, a Computer Science and Engineering student at Birla Institute of Technology, graduating in 2027. I'm a passionate Software Developer with hands-on experience building production web applications, mobile applications, backend systems, and AI-powered solutions.
+
+I currently work as a **Software Developer Intern at [Agrix Agrotech Pvt. Ltd.](https://agrix.com/)**, where I develop Flutter applications, build features from scratch, integrate REST APIs, and implement machine-operation and map-based tracking workflows.
+
+Alongside my internship, I've worked as a **Freelance Full-Stack Developer**, building [BookingCRM](https://crm-website-main.vercel.app/login), a production CRM platform using React, TypeScript, NestJS, PostgreSQL, Prisma, and Redis. I've also delivered multiple client websites for Indian and international clients.
+
+I'm interested in building scalable software products, solving real-world engineering problems, exploring Generative AI, and turning ideas into working applications.
+
+## 💼 Experience
+
+**Software Developer Intern – [Agrix Agrotech Pvt. Ltd.](https://agrix.com/)**
+
+- Developing multiple Flutter applications and features from scratch.
+- REST API integration and backend-connected workflows.
+- Machine-operation features, searchable dropdowns, and map-based tracking.
+- Debugging authentication, API, and application issues.
+
+**Freelance Full-Stack Developer – [BookingCRM](https://crm-website-main.vercel.app/login)**
+
+- Built and maintained a production CRM platform.
+- Developed backend APIs, database workflows, authentication, RBAC, and Redis caching.
+- Worked with React, TypeScript, NestJS, PostgreSQL, Prisma, and Docker.
+
+**Freelance Web Developer – Client Projects**
+
+- [DZ Marketing Solutions](https://dz-marketing-solutions-ckom.vercel.app/)
+- [Dasyazuber Travel](https://dasyazuber.com/)
+- [i-Spot Solutions](https://www.i-spotsolutions.com/)
+- Built and deployed responsive websites for Indian and international clients using React, Next.js, TypeScript, and Tailwind CSS.
+
+## 🛠️ Technical Skills
+
+**Programming:** Python, C++, Java, JavaScript, TypeScript, SQL, Dart
+
+**Frontend:** React.js, Next.js, HTML5, CSS3, Tailwind CSS, Responsive UI
+
+**Backend:** Node.js, NestJS, Express.js, REST APIs, JWT, RBAC
+
+**Databases:** PostgreSQL, MySQL, MongoDB, Redis, Prisma
+
+**Mobile Development:** Flutter, Dart, REST API Integration
+
+**AI & Generative AI:** RAG, LLM Applications, LangChain, FAISS, Sentence Transformers, Embeddings, Semantic Search, Llama.cpp, Local LLM Inference, Streamlit, Prompt Engineering
+
+**Tools & Platforms:** Git, GitHub, Docker, Postman, CI/CD, Vercel, Render, Neon
+
+**Computer Science:** Data Structures and Algorithms, OOP, DBMS, Operating Systems, Computer Networks
+
+## 🚀 Featured Projects
+
+**1. [BookingCRM – Production CRM Platform](https://crm-website-main.vercel.app/login)**
+
+A full-stack CRM platform featuring booking management, customer management, revenue dashboards, notifications, global search, activity logs, authentication, and role-based access control.
+
+**Tech:** React, TypeScript, NestJS, PostgreSQL, Prisma, Redis.
+
+**2. [RAG-Powered Document Q&A System](https://github.com/amittiwari08/RAG-Powered-Document-QA-System)**
+
+An offline AI application that allows users to upload documents and ask questions. Uses semantic search and a local LLM to generate context-grounded answers with source citations.
+
+**Tech:** Python, Streamlit, LangChain, FAISS, Sentence Transformers, Llama.cpp.
+
+**3. OmniMind AI – AI Task Workspace**
+
+An AI task-workspace MVP designed to interpret tasks, break them into smaller steps, select suitable AI capabilities, and verify results. Currently under development.
+
+**Tech:** Next.js, React, TypeScript, Tailwind CSS.
+
+**4. Freelance Client Websites**
+
+Developed responsive websites for [DZ Marketing Solutions](https://dz-marketing-solutions-ckom.vercel.app/), [Dasyazuber Travel](https://dasyazuber.com/), and [i-Spot Solutions](https://www.i-spotsolutions.com/).
+
+## 🤝 Currently Working On
+
+Flutter application development, full-stack engineering, and expanding my AI-powered application development skills.
+
+## 🤝 Looking to Collaborate On
+
+Full-stack applications, SaaS platforms, AI/LLM products, automation tools, and innovative mobile applications.
+
+## 🌱 Currently Learning
+
+Advanced system design, scalable backend architecture, Generative AI, LLM integrations, and production-level software engineering.
+
+## 💬 Ask Me About
+
+React, Next.js, Node.js, NestJS, Flutter, REST APIs, PostgreSQL, Redis, CRM development, RAG, and AI applications.
+
+## ⚡ Fun Fact
+
+I enjoy turning ideas into real working products and have experience building software for both freelance clients and production environments.
+
+## 🔗 Connect With Me
+
+- **Portfolio:** https://amitportfolio0.netlify.app/
+- **GitHub:** https://github.com/amittiwari08
+- **LinkedIn:** https://www.linkedin.com/in/amit-tiwari-78956224
 
 
 ## 🌐 Socials:
