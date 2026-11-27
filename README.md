@@ -7,12 +7,8 @@ I'm a Computer Science and Engineering student at **Birla Institute of Technolog
 I enjoy turning ideas into real-world products, solving challenging problems, and continuously exploring new technologies.
 
 <p align="left">
-  <a href="https://github.com/amittiwari08">
-    <img src="https://komarev.com/ghpvc/?username=amittiwari08&label=Profile%20Views&color=6366f1&style=flat" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com/amittiwari08?tab=followers">
-    <img src="https://img.shields.io/github/followers/amittiwari08?label=Followers&style=flat&color=blue" alt="GitHub Followers"/>
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=amittiwari08&label=Profile%20Views&color=6366f1&style=flat" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/amittiwari08?label=Followers&style=flat&color=blue" alt="GitHub Followers"/>
 </p>
 
 ---
@@ -103,13 +99,7 @@ I enjoy turning ideas into real-world products, solving challenging problems, an
 
 ---
 
-### 🏆 GitHub Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=amittiwari08&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" />
-</p>
-
----
 
 ### 🌐 Connect With Me
 
